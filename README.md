@@ -29,7 +29,7 @@ index=main sourcetype="zeek_dns" | timechart span=30m count
 ```
 
 ## Dashboard
-![Busiest hosts](busiest-hosts.png)
-![Failed lookups by host](failed-lookups.png)
-![Failed lookup types](lookup-types.png)
-![DNS traffic over time](traffic-timeline.png)
+![Busiest hosts](Busiest%20Hosts.png)
+![Failed lookups by host](Failed%20Lookups%20by%20Host.png)
+![Failed lookup types](Failed%20Lookup%20Types%20for%20192.168.202.79.png)
+![DNS traffic over time](DNS%20Traffic%20Over%20Time.png)
